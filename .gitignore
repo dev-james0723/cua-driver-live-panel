@@ -1,0 +1,6 @@
+# Compiled native Swift binary (built locally by install.sh / auto-built on first run)
+engine/cua-stream-engine
+engine/cua-stream-engine.tmp
+*.pyc
+__pycache__/
+.DS_Store
